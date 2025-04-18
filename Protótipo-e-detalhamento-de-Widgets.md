@@ -65,7 +65,7 @@ Organiza seus widgets filhos de forma vertical . É usado para estruturar blocos
 ### Text  
 Exibe textos simples na tela, como títulos, descrições e botões. 
 
-### ListView (com scrollDirection: Axis.horizontal)  
+### ListView  
 Permite exibir uma lista de itens rolável. 
 
 ### Image  
