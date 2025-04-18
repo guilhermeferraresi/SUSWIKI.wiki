@@ -41,14 +41,14 @@ https://github.com/user-attachments/assets/ad62c214-5a00-4124-9431-bfcd60ac024b
 ## Tela de Filmes de Destaque
 ![filmesDestaque](https://github.com/user-attachments/assets/f731bcfb-b51d-4560-9a21-91251afe8ffd)
 <br>
-###Widgets Utilizados:
+### Widgets Utilizados:
 - Scaffold  
 - AppBar  
 - SingleChildScrollView  
 - Column  
 - Text
 
-### Explicação dos widgets:
+# Explicação dos widgets:
 
 ### Scaffold  
 É a estrutura principal da tela. Permite organizar os elementos visuais com facilidade.
