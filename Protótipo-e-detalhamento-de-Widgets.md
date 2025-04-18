@@ -1,5 +1,5 @@
 # Protótipo
-https://github.com/user-attachments/assets/118bf5f1-0597-4dda-8b95-7e91c84affa5
+https://github.com/user-attachments/assets/ad62c214-5a00-4124-9431-bfcd60ac024b
 
 ## Tela Inicial:
 ![WhatsApp Image 2025-04-17 at 6 25 37 PM](https://github.com/user-attachments/assets/7437d2fa-7c03-47ae-9ed9-ecd4c06cbc19)
