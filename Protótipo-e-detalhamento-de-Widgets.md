@@ -5,15 +5,15 @@ https://github.com/user-attachments/assets/ad62c214-5a00-4124-9431-bfcd60ac024b
 ![WhatsApp Image 2025-04-17 at 6 25 37 PM](https://github.com/user-attachments/assets/7437d2fa-7c03-47ae-9ed9-ecd4c06cbc19)
 <br/>
 ### Widgets Utilizados:
-* Scaffold
-* AppBar  
-* IconButton  
-* Column  
-* Text  
+* Scaffold (Define o layout da página)
+* AppBar (Cria a barra do topo que contém o nosso nome um botão para pesquisar)
+* IconButton (Coloca o ícone de lupa como um botão)
+* Column  (Dispõe o conteúdo do aplicativo em colunas)
+* Text  (Coloca o texto na tela)
 * ListView 
-* Image  
-* GestureDetector  
-* ElevatedButton
+* Image  (Coloca as imagens)
+* GestureDetector  (Possibilita o clique no card para abrir outra tela)
+* ElevatedButton (Cria o botão que direciona para a tela do gênero do filme)
 
 ## Tela do Filme:
 ![telaFilme](https://github.com/user-attachments/assets/3b405f1f-2fb0-4bdd-9f0f-2f68dfebfef5)
@@ -24,9 +24,9 @@ https://github.com/user-attachments/assets/ad62c214-5a00-4124-9431-bfcd60ac024b
 * Column  
 * Image  
 * Text  
-* Padding  
-* SingleChildScrollView  
-* RichText
+* Padding  (Ajusta as distâncias entre os widgets)
+* SingleChildScrollView  (Possibilita a rolagem do conteúdo)
+* RichText (Exibe o título do filme de forma mais estilizada do que um texto convencional)
 
 ## Tela de Histórico do Gênero:
 ![historico](https://github.com/user-attachments/assets/e5ea1d34-330e-47ee-be1c-05f78dcf1419)
